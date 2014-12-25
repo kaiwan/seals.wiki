@@ -9,7 +9,7 @@ Steps:
 prerequisites (GNU toolchain), etc. (read through the "Kernel / embedded" 
 links below).
 
-2. **Install all required components **before starting to use these scripts:
+2. **Install all required components** before starting to use these scripts:
  - x86-to-ARM toolchain (see download links below)
    (remember to change the PATH env variable to point to the toolchain bin/ folder)
  - busybox middleware component
@@ -58,5 +58,6 @@ http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/arm-2014.
 
 
 -Kaiwan N Billimoria
-kaiwan-at-kaiwantech-dot-com
-http://kaiwantech.in
+Em: kaiwan-at-kaiwantech-dot-com  
+Web: [kaiwantech.in](http://kaiwantech.in)  
+
