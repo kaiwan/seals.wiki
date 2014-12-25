@@ -32,12 +32,16 @@ You can use your distro's package manager software to install all packages
  libraries, init & etc files/scripts, device nodes, etc.
  We now use an ext4 filesystem, formatted upon a *non-volatile SDcard* as 
  the root filesystem!
- *Use this script by default*
+** *Use this script by default***
 
 3_build_QEMU_ARM_initrd.sh  : in addition to what 2build does, also:
  Populates the root filesystem with a fully built 'valgrind' for ARMv7.
  This increases space usage by the initrd image by ~85 MB!
-_Note that valgrind will only work when you use the ARM v7 cpu variant_.
+_Note that valgrind will only work when you use the ARM v7 cpu variant_.  
+
+**!NOTE!** 
+The 2_build_QEMU_ARM_sdcard.sh is the recommended one to use. The other two are not under active development and have been minimally tested.  
+
 
 **4. The build configuration script**  
 Name: build.config 
