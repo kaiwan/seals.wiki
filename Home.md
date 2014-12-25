@@ -5,11 +5,11 @@ How to use this project:
 ---------------------------------------------------------------
 Steps:
 ---------------------------------------------------------------
-1. Familiarize yourself with the embedded Linux build environment, 
+1. **Familiarize yourself** with the embedded Linux build environment, 
 prerequisites (GNU toolchain), etc. (read through the "Kernel / embedded" 
 links below).
 
-2. Install all required components before starting to use these scripts:
+2. **Install all required components **before starting to use these scripts:
  - x86-to-ARM toolchain (see download links below)
    (remember to change the PATH env variable to point to the toolchain bin/ folder)
  - busybox middleware component
@@ -21,8 +21,8 @@ You can use your distro's package manager software to install all packages
 (typically apt-get / dpkg on Debian/Ubuntu/Mint or yum on Fedora).
 
 
-3. The SEALs - "Simple Embedded Arm Linux system" - build scripts:
----------------------------------------------------------------
+**3. The SEALs - "Simple Embedded Arm Linux system" - build scripts:**
+
 1_build_QEMU_ARM_initrd.sh  :  very simplistic build script.
  Builds only a ARM Linux kernel, simple initrd-based root filesystem: static 
  busybox, no shared libraries.
@@ -37,10 +37,10 @@ You can use your distro's package manager software to install all packages
 3_build_QEMU_ARM_initrd.sh  : in addition to what 2build does, also:
  Populates the root filesystem with a fully built 'valgrind' for ARMv7.
  This increases space usage by the initrd image by ~85 MB!
- Note that valgrind will only work when you use the ARM v7 cpu variant.
----------------------------------------------------------------
+_Note that valgrind will only work when you use the ARM v7 cpu variant_.
 
 
+**Resources / Links**
 Please refer these links for detailed info; in fact, the scripts were developed
 using these resources extensively! 
 
