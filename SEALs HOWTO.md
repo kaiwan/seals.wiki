@@ -39,22 +39,47 @@ You can use your distro's package manager software to install all packages
  This increases space usage by the initrd image by ~85 MB!
 _Note that valgrind will only work when you use the ARM v7 cpu variant_.
 
+**4. The build configuration script**  
+Name: build.config 
 
-**Resources / Links**
+To help the developer configure the project environment, the build scripts
+parse in and use a configuration script. This lets you (the developer/user) easily
+change things like the paths to the toolchain, busybox source, images folder, etc.
+Also, the ARM ISA to build against (choice is currently between the ARMv5 and ARMv7), the 
+Linux kernel source tree location, etc.  
+
+Please read through and edit as required, the config file. 
+
+The beginning part: 
+This is the configuration file; all config variables must go here.  
+!! IMP NOTE TO THE END-USER OF THIS PROJECT !!  
+You are responsible for editing this configuration file, setting the 
+variables to sane values.
+To help you out, the place in the source below which has the config  
+variables that you MUST update have been marked with a comment line 
+as follows:  
+@@@@@  
+So, you could just search for this string '@@@@@' (excluding the quotes of course),  
+and make sure you update the following config variable(s) to the sane value  
+for your box.   
+
+
+
+**Resources / Links**  
 Please refer these links for detailed info; in fact, the scripts were developed
 using these resources extensively! 
 
 Kernel / embedded : 
-  http://balau82.wordpress.com/2012/03/31/compile-linux-kernel-3-2-for-arm-and-emulate-with-qemu/
-  [OLD LINK]: http://balau82.wordpress.com/2010/03/22/compiling-linux-kernel-for-qemu-arm-emulator/
-  Busybox: http://balau82.wordpress.com/2010/03/27/busybox-for-arm-on-qemu/
+  http://balau82.wordpress.com/2012/03/31/compile-linux-kernel-3-2-for-arm-and-emulate-with-qemu/  
+  [OLD LINK]: http://balau82.wordpress.com/2010/03/22/compiling-linux-kernel-for-qemu-arm-emulator/  
+  Busybox: http://balau82.wordpress.com/2010/03/27/busybox-for-arm-on-qemu/  
+ 
+Many thanks to Balau for the knowledge and inspiration! :)  
 
-Many thanks to Balau for the knowledge and inspiration! :)
-
-x86-to-ARM Toolchain download:
-http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/
-Eg. link to direct download:
-http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.bin
+x86-to-ARM Toolchain download:  
+http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/  
+Eg. link to direct download:  
+http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.bin  
 
 
 -Kaiwan N Billimoria  
