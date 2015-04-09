@@ -79,11 +79,6 @@ Kernel / embedded :
  
 Many thanks to Balau for the knowledge and inspiration! :)  
 
-x86-to-ARM Toolchain download:  
-http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/  
-Eg. link to direct download:  
-http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.bin  
-
 
 -Kaiwan N Billimoria  
 Em: kaiwan-at-kaiwantech-dot-com  
