@@ -11,7 +11,7 @@ prerequisites (GNU toolchain), etc. (read through the links provided below).
 
 2. **Install all required components** before starting to use these scripts:
 
-Please read the ['HOWTO Install all required components for SEALS'](https://github.com/kaiwan/seals/wiki/HOWTO-Install-required-packages-on-the-Host-for-SEALS) wiki page for details.
+Please read the ['HOWTO Install required packages on the Host for SEALS'](https://github.com/kaiwan/seals/wiki/HOWTO-Install-required-packages-on-the-Host-for-SEALS) wiki page for details.
 
  - x86-to-ARM toolchain (pl see download links below)
 _   (remember to change the PATH env variable to point to the toolchain bin/ folder)_
