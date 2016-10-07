@@ -1,4 +1,4 @@
-SEALs - "Simple Embedded Arm Linux system" 
+# SEALs - "Simple Embedded Arm Linux system" 
 Custom kernel + root filesystem for an "embedded" QEMU/ARM-32 Linux system.
 
 How to use this project:
@@ -7,9 +7,12 @@ Steps:
 ---------------------------------------------------------------
 1. **Familiarize yourself** with the embedded Linux build environment, 
 prerequisites (GNU toolchain), etc. (read through the links provided below).  
-
+(And do glance through the ['Home' wiki page](https://github.com/kaiwan/seals/wiki) first).
 
 2. **Install all required components** before starting to use these scripts:
+
+Please read the ['HOWTO Install all required components for SEALS'](https://github.com/kaiwan/seals/wiki/HOWTO-Install-required-packages-on-the-Host-for-SEALS) wiki page for details.
+
  - x86-to-ARM toolchain (pl see download links below)
 _   (remember to change the PATH env variable to point to the toolchain bin/ folder)_
  - busybox middleware component
