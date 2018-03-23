@@ -1,8 +1,7 @@
 Setting up your system to try out the SEALS project (in a nutshell, allowing one to build a “skeletal” ARM/Linux kernel and root filesystem emulated using Qemu):
 
 ## **Required Components:**
-* x86-to-ARM toolchain
-* If x86_64 host, you will require to install support for 32-bit libraries on the host
+* x86-to-ARM Linaro toolchain
 * Kernel configuration menu : libncurses5-dev
 * Busybox (see http://busybox.net )
 * mkfs.ext4
@@ -11,31 +10,37 @@ Setting up your system to try out the SEALS project (in a nutshell, allowing one
 
 ## Details
 
-In general, it's a good idea to first determine of your network requires to go through a proxy to access the distro's software repositories.
-Also do a 
-`sudo apt-get update`
-first.
-
 ### x86-to-ARM GNU Toolchain
 
 _**[UPDATE: 23Mar2018: the download links provided earlier) for the Mentor Graphics toolchain do not work any longer.**_
-_**Thus, we show how to install the toolchain package(s)]**_.
+_**Thus, we show how to install the toolchain ]**_.
 
-On Ubuntu:
+NOTE- often, folks install a toolchain using the distro's package management software
+(like apt, dnf or yum). Well, that does install a basic toolchain but I find that it's
+incomplete in an important aspect: the toolchain 'sysroot' libraries, sbin and usr components!
 
-`sudo apt install gcc-arm-linux-gnueabi binutils-arm-linux-gnueabi`
+For this reason, I strongly suggest you don't take the shortcut and just install a toolchain
+via the package manager; rather, follow the steps below to properly install the **Linaro 
+x86-to-ARM GNU EABI5 toolchain on Linux**:
 
-On Fedora, install it with:
+_The links provided below are representative; they're fine as of this writing (Mar 2018) but
+may change in future._
 
-`sudo dnf install arm-none-eabi-binutils-cs-1\:2.28-3.fc27.x86_64 arm-none-eabi-gcc-cs-1\:7.1.0-5.fc27.x86_64`
+1. The toolchain xz: 
+URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz
+1. The 'sysroot' xz (holds the libraries, etc): 
+URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2017.11-arm-linux-gnueabihf.tar.xz
+1. Set the `CXX_LOC` variable in the build.config file to the download location on your disk.
 
-The above example was for Fedora 27 particularly; in general, the syntax is:
 
-`sudo dnf install arm-none-eabi-binutils-cs-<version#> arm-none-eabi-gcc-cs-<version-#>`
+[A good resource on Toolchains: [https://elinux.org/Toolchains](https://elinux.org/Toolchains) ].
 
-Tip: Fedora case above: to get the version number, type the above command and after typing `arm-none-eabi-binutils-` press the [Tab] key twice; it will auto-complete providing a list of choices; choose the latest version and press [Enter].
 
-A good resource on Toolchains: [https://elinux.org/Toolchains](https://elinux.org/Toolchains) .
+For the installs performed below, and in general, it's a good idea to first determine
+if your network requires to go through a proxy to access the distro's software repositories.
+Also do a 
+`sudo apt-get update`
+first.
 
 ### Kernel configuration menu : 
 Support to display the curses-based menu used in 'make menuconfig' requires the installation of certain headers:
@@ -45,4 +50,3 @@ Support to display the curses-based menu used in 'make menuconfig' requires the 
 **Qemu for ARM**
 
 `sudo apt-get install qemu-system-arm`
-
