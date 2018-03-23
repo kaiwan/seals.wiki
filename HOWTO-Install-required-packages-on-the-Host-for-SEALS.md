@@ -35,12 +35,14 @@ The above example was for Fedora 27 particularly; in general, the syntax is:
 
 Tip: Fedora case above: to get the version number, type the above command and after typing `arm-none-eabi-binutils-` press the [Tab] key twice; it will auto-complete providing a list of choices; choose the latest version and press [Enter].
 
-In general, a good resource on Toolchains: [https://elinux.org/Toolchains](https://elinux.org/Toolchains) .
+A good resource on Toolchains: [https://elinux.org/Toolchains](https://elinux.org/Toolchains) .
 
 ### Kernel configuration menu : 
 Support to display the curses-based menu used in 'make menuconfig' requires the installation of certain headers:
+
 `sudo apt-get install libncurses5-dev`
 
-Qemu for ARM
-	`sudo apt-get install qemu-system-arm`
+Qemu for ARM	
+
+`sudo apt-get install qemu-system-arm`
 
