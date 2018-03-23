@@ -8,6 +8,8 @@ Setting up your system to try out the SEALS project (in a nutshell, allowing one
 * Qemu for ARM
 
 
+***
+
 ## Details
 
 ### x86-to-ARM GNU Toolchain
@@ -30,11 +32,18 @@ may change in future._
 URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz
 1. The 'sysroot' xz (holds the libraries, etc): 
 URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2017.11-arm-linux-gnueabihf.tar.xz
-1. Set the `CXX_LOC` variable in the build.config file to the download location on your disk.
+1. Extract the above .tar.xz files (I extracted them into my ~/Downloads dir)
+1. Set, in the _build.config_ file:
+
+   the `CXX` variable to the toolchain prefix (usually `arm-linux-gnueabihf-` )
+
+   the `CXX_LOC` variable  to the download location on your disk.
 
 
 [A good resource on Toolchains: [https://elinux.org/Toolchains](https://elinux.org/Toolchains) ].
 
+
+***
 
 For the installs performed below, and in general, it's a good idea to first determine
 if your network requires to go through a proxy to access the distro's software repositories.
