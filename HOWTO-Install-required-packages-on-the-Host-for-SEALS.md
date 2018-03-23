@@ -42,7 +42,7 @@ Support to display the curses-based menu used in 'make menuconfig' requires the 
 
 `sudo apt-get install libncurses5-dev`
 
-Qemu for ARM	
+**Qemu for ARM**
 
 `sudo apt-get install qemu-system-arm`
 
