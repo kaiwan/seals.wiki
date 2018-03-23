@@ -31,22 +31,21 @@ Name: build.config
 To help the developer configure the project environment, the build scripts
 parse in and use a configuration script. This lets you (the developer/user) easily
 change things like the paths to the toolchain, busybox source, images folder, etc.
-Also, the ARM ISA to build against (choice is currently between the ARMv5 and ARMv7), the 
+Also, the ARM ISA to build against (choice currently is the ARMv7), the 
 Linux kernel source tree location, etc.  
 
 
 **4. The SEALs - "Simple Embedded Arm Linux system" - build script:**
 
-build_QEMU_ARM_sdcard.sh  : the SEALS main build script.
+build_SEALS.sh  : the SEALS main build script.
  ARMv7 ARM Linux kernel, enhanced root filesystem: dynamic busybox, shared 
  libraries, init & etc files/scripts, device nodes, etc.
  We now use an ext4 filesystem, formatted upon a *non-volatile SDcard* as 
  the root filesystem!
-** *Use this script by default***
 
 [UPDATE:
 Older scripts, 1_build* and 3_build* now retired from use. 
-Just use the above build_QEMU_ARM_sdcard.sh script.
+Just use the above build_SEALS.sh script.
 ]
 
 
@@ -62,6 +61,6 @@ Many thanks to Balau for the knowledge and inspiration! :)
 
 
 -Kaiwan N Billimoria  
-Em: kaiwan-at-kaiwantech-dot-com  
-Web: [kaiwantech.in](http://kaiwantech.in)  
+Em: kaiwan-dot-billimoria-at-gmail-dot-com  
+Web: [kaiwantech.wordpress.com](http://kaiwantech.wordpress.com)  
 
