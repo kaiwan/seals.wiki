@@ -18,19 +18,24 @@ first.
 
 ### x86-to-ARM GNU Toolchain
 
-Download a toolchain here:
-http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/ 
+_**[UPDATE: 23Mar2018: the download links provided earlier) for the Mentor Graphics toolchain do not work any longer.**_
+_**Thus, we show how to install the toolchain package(s)]**_.
 
-Eg. link to direct download:
-http://sourcery.mentor.com/public/gnu_toolchain/arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.bin 
+On Ubuntu:
 
-Then run the above .bin file as a shell script – it will self-extract and perform a wizard-based installation of the toolchain onto your host).
+`sudo apt install gcc-arm-linux-gnueabi binutils-arm-linux-gnueabi`
 
-**IMPORTANT**: If on an x86_64 host (the usual case nowadays), you will require to install support for 32-bit libraries on the host:
-Go to https://sourcery.mentor.com/GNUToolchain/kbentry62 and follow instructions there (based on your Linux distro and version).
+On Fedora, install it with:
 
-For folks running the host on Debian or Ubuntu Linux 12.04 or later, the Short Answer to install all required 32-bit libraries is to run:
-`sudo apt-get install libgtk2.0-0:i386 libxtst6:i386 gtk2-engines-murrine:i386 lib32stdc++6 libxt6:i386 libdbus-glib-1-2:i386 libasound2:i386 `
+`sudo dnf install arm-none-eabi-binutils-cs-1\:2.28-3.fc27.x86_64 arm-none-eabi-gcc-cs-1\:7.1.0-5.fc27.x86_64`
+
+The above example was for Fedora 27 particularly; in general, the syntax is:
+
+`sudo dnf install arm-none-eabi-binutils-cs-<version#> arm-none-eabi-gcc-cs-<version-#>`
+
+Tip: Fedora case above: to get the version number, type the above command and after typing `arm-none-eabi-binutils-` press the [Tab] key twice; it will auto-complete providing a list of choices; choose the latest version and press [Enter].
+
+In general, a good resource on Toolchains: [https://elinux.org/Toolchains](https://elinux.org/Toolchains) .
 
 ### Kernel configuration menu : 
 Support to display the curses-based menu used in 'make menuconfig' requires the installation of certain headers:
