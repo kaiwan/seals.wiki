@@ -7,7 +7,13 @@ Setting up your system to try out the SEALS project (in a nutshell, allowing one
 * mkfs.ext4
 * Qemu for ARM
 
+## * Optional *
+Having the versatile 'strace' on-board is always helpful!
+Finally, have found a website that describes how to successfully cross-compile this elusive
+little utility for ARM! Here it is:
+[Cross compiling for ARM with Ubuntu 16.04 LTS](http://jensd.be/800/linux/cross-compiling-for-arm-with-ubuntu-16-04-lts)
 
+Have used it on Fedora 28 with the above described Linaro toolchain and all went well.
 ***
 
 ## Details
