@@ -7,7 +7,7 @@ Setting up your system to try out the SEALS project (in a nutshell, allowing one
 * mkfs.ext4
 * Qemu for ARM
 
-## * Optional *
+### Optional : strace
 Having the versatile 'strace' on-board is always helpful!
 Finally, have found a website that describes how to successfully cross-compile this elusive
 little utility for ARM! Here it is:
