@@ -39,16 +39,19 @@ may change in future._
 Navigate to the above URL and download the latest version of gcc-linaro-x.y.z-[...] and sysroot-glibc-linaro-<ver...>.
 
 _Quick links to particular releases:_
-1. The toolchain xz: 
-URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz
-1. The 'sysroot' xz (holds the libraries, etc): 
-URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2017.11-arm-linux-gnueabihf.tar.xz
+[Required] The toolchain xz: 
+URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/gcc-linaro-7.3.1-2018.05-x86_64_arm-linux-gnueabihf.tar.xz
+
+[Optional] The 'sysroot' xz (holds all libraries, etc): 
+URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2018.05-arm-linux-gnueabihf.tar.xz
+
+_**Steps after downloading:**_
 1. Extract the above .tar.xz files (I extracted them into my ~/Downloads dir)
-1. Set, in the _build.config_ file:
+2. Set, in the _build.config_ file:
 
-   the `CXX` variable to the toolchain prefix (usually `arm-linux-gnueabihf-` )
+   2.1 the `CXX` variable to the toolchain prefix (usually `arm-linux-gnueabihf-` )
 
-   the `CXX_LOC` variable  to the download location on your disk.
+   2.2 the `CXX_LOC` variable  to the download location on your disk.
 
 
 [A good resource on Toolchains: [https://elinux.org/Toolchains](https://elinux.org/Toolchains) ].
