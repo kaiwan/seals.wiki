@@ -36,9 +36,13 @@ may change in future._
 
 [Linaro Releases - ARM Toolchain download link.](https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/)
 
-Navigate to the above URL and download the latest version of gcc-linaro-x.y.z-[...] and sysroot-glibc-linaro-<ver...>.
+Navigate to the above URL and download the latest version of gcc-linaro-x.y.z-[...] and sysroot-glibc-linaro-<ver...>
+-OR-
+use the direct 'quick' links below to download.
+
 
 _Quick links to particular releases:_
+
 [Required] The toolchain xz: 
 URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/gcc-linaro-7.3.1-2018.05-x86_64_arm-linux-gnueabihf.tar.xz
 
