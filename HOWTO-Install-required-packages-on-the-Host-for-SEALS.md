@@ -13,7 +13,7 @@ Finally, have found a website that describes how to successfully cross-compile t
 little utility for ARM! Here it is:
 [Cross compiling for ARM with Ubuntu 16.04 LTS](http://jensd.be/800/linux/cross-compiling-for-arm-with-ubuntu-16-04-lts)
 
-Have used it on Fedora 28 with the above described Linaro toolchain and all went well.
+Have used it on Fedora 28 with the Linaro toolchain (see below) and all went well.
 ***
 
 ## Details
@@ -34,6 +34,11 @@ x86-to-ARM GNU EABI5 toolchain on Linux**:
 _The links provided below are representative; they're fine as of this writing (Mar 2018) but
 may change in future._
 
+[Linaro Releases - ARM Toolchain download link.](https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/)
+
+Navigate to the above URL and download the latest version of gcc-linaro-x.y.z-[...] and sysroot-glibc-linaro-<ver...>.
+
+_Quick links to particular releases:_
 1. The toolchain xz: 
 URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/gcc-linaro-7.2.1-2017.11-x86_64_arm-linux-gnueabihf.tar.xz
 1. The 'sysroot' xz (holds the libraries, etc): 
