@@ -34,20 +34,9 @@ x86-to-ARM GNU EABI5 toolchain on Linux**:
 _The links provided below are representative; they're fine as of this writing (Mar 2018) but
 may change in future._
 
-[Linaro Releases - ARM Toolchain download link.](https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/)
+[Linaro Releases - ARM Toolchain download link page.](https://releases.linaro.org/components/toolchain/binaries/)
 
-Navigate to the above URL and download the latest version of gcc-linaro-x.y.z-[...] and sysroot-glibc-linaro-<ver...>
--OR-
-use the direct 'quick' links below to download.
-
-
-_Quick links to particular releases:_
-
-[Required] The toolchain xz: 
-URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/gcc-linaro-7.3.1-2018.05-x86_64_arm-linux-gnueabihf.tar.xz
-
-[Optional] The 'sysroot' xz (holds all libraries, etc): 
-URL: https://releases.linaro.org/components/toolchain/binaries/latest/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2018.05-arm-linux-gnueabihf.tar.xz
+Navigate to the above URL and download the latest stable version of gcc-linaro-x.y.z-[...] and sysroot-glibc-linaro-<ver...>
 
 _**Steps after downloading:**_
 1. Extract the above .tar.xz files (I extracted them into my ~/Downloads dir)
