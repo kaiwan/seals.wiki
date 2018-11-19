@@ -31,12 +31,21 @@ For this reason, I strongly suggest you don't take the shortcut and just install
 via the package manager; rather, follow the steps below to properly install the **Linaro 
 x86-to-ARM GNU EABI5 toolchain on Linux**:
 
-_The links provided below are representative; they're fine as of this writing (Mar 2018) but
+_The links provided below are representative; they're fine as of this writing (Nov 2018) but
 may change in future._
 
 [Linaro Releases - ARM Toolchain download link page.](https://releases.linaro.org/components/toolchain/binaries/)
 
 Navigate to the above URL and download the latest stable version of gcc-linaro-x.y.z-[...] and sysroot-glibc-linaro-<ver...>
+
+(As of this writing, here are the download links:
+- Toolchain\: GCC ver 7.3.1 \:  https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/gcc-linaro-7.3.1-2018.05-x86_64_arm-linux-gnueabihf.tar.xz
+- Sysroot\: https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2018.05-arm-linux-gnueabihf.tar.xz
+
+FYI, the 'sysroot' zip file contains the content on the target of the following directories:
+ /etc  /lib  /sbin  /usr  /var
+This content is very important and required on the target root filesystem (the SEALS script will detect it's presence and copy across all the data to the target rootfs).
+).
 
 _**Steps after downloading:**_
 1. Extract the above .tar.xz files (I extracted them into my ~/Downloads dir)
