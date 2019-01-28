@@ -70,6 +70,10 @@ Also do a
 first.
 
 ### Kernel configuration menu : 
+### NOTE  Specifying an incorrect kernel configuration often results in the kernel (qemu) hanging very early
+at boot. So getting the kernel config right is critical. Hence, to help the user, we provide a working sample
+kernel config file (for kernel ver 4.14.52) here: `doc/kconfig_4.14.52`. One could use this as a base.
+
 Support to display the curses-based menu used in 'make menuconfig' requires the installation of certain headers:
 
 `sudo apt-get install libncurses5-dev`
