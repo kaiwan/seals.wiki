@@ -13,6 +13,7 @@ An ASCII text config file - ./build.config (it's a small script itself, really) 
 
 * The script essentially carries out the following "tasks":
 * Kernel config and build
+   (see a sample kernel config file here: `doc/kconfig_4.14.52`)
 * Root filesystem config and 
 *  Generation of rootfs ext4 image file
 * Images and config file backup
