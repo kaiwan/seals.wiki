@@ -39,9 +39,10 @@ may change in future._
 Navigate to the above URL and download the latest stable version of gcc-linaro-x.y.z-[...] 
 (and sysroot-glibc-linaro-<ver...>, not mandatory)
 
-(As of this writing, here are the download links:
-- Toolchain\: GCC ver 7.3.1 \:  https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/gcc-linaro-7.3.1-2018.05-x86_64_arm-linux-gnueabihf.tar.xz
-- Sysroot\: https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2018.05-arm-linux-gnueabihf.tar.xz
+(As of this writing, here are the download links [_update_] to gcc v9.x:
+- Toolchain\: GCC ver 9.2-2019.12 \: [download](https://developer.arm.com/-/media/Files/downloads/gnu-a/9.2-2019.12/binrel/gcc-arm-9.2-2019.12-aarch64-arm-none-linux-gnueabihf.tar.xz?revision=1ef39cbc-ec99-4739-b9d9-494b14807fd8&la=en&hash=EE041595D91264CFC5994172CEE5264481122258)
+
+- (Older) Sysroot\: https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2018.05-arm-linux-gnueabihf.tar.xz
 
 FYI, the 'sysroot' compressed file contains overlapping content and is therefore not mandatory to install.
 ).
