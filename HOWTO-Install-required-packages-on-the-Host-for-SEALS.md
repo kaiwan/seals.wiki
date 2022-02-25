@@ -31,35 +31,30 @@ For this reason, I strongly suggest you don't take the shortcut and just install
 via the package manager; rather, follow the steps below to properly install the **Linaro 
 x86-to-ARM GNU EABI5 toolchain on Linux**:
 
-_The links provided below are representative; they're fine as of this writing (Nov 2018) but
+_The links provided below are representative; they're fine as of this writing (Feb 2022) but
 may change in future._
 
-[Linaro Releases - ARM Toolchain download link page.](https://releases.linaro.org/components/toolchain/binaries/)
+_**Update: location for ARM Toolchain download**_
 
-Navigate to the above URL and download the latest stable version of gcc-linaro-x.y.z-[...] 
-(and sysroot-glibc-linaro-<ver...>, not mandatory)
+[ARM Toolchain download, from the ARM Developer website for A-profile architecture](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-a/downloads)
 
-(As of this writing, here are the download links [_update_] to gcc v9.x:
-- Toolchain\: GCC ver 9.2-2019.12 \: [download](https://developer.arm.com/-/media/Files/downloads/gnu-a/9.2-2019.12/binrel/gcc-arm-9.2-2019.12-aarch64-arm-none-linux-gnueabihf.tar.xz?revision=1ef39cbc-ec99-4739-b9d9-494b14807fd8&la=en&hash=EE041595D91264CFC5994172CEE5264481122258)
+Navigate to the above URL, to the section labelled _x86_64 Linux hosted cross compilers_ and download the latest stable version of 
+`gcc-arm-x.y.z-x86_64-arm-none-linux-gnueabihf.tar.xz`
 
-- (Older) Sysroot\: https://releases.linaro.org/components/toolchain/binaries/latest-7/arm-linux-gnueabihf/sysroot-glibc-linaro-2.25-2018.05-arm-linux-gnueabihf.tar.xz
-
-FYI, the 'sysroot' compressed file contains overlapping content and is therefore not mandatory to install.
-).
 
 _**Steps after downloading:**_
-1. Extract the above gcc-linaro-*.tar.xz file (I extracted them into my ~/Downloads dir)
+1. Extract the above `gcc-arm-x.y.z-x86_64-arm-none-linux-gnueabihf.tar.xz` file (I extracted them into my ~/Downloads dir)
 2. Set, in the _build.config_ file:
 
-   2.1 the `CXX` variable to the toolchain prefix (usually `arm-linux-gnueabihf-` )
+   2.1 the `CXX` variable to the toolchain prefix (usually `arm-none-linux-gnueabihf-` )
 
-   2.2 the `CXX_LOC` variable  to the download location on your disk.
+   2.2 the `CXX_LOC` variable to the download location on your disk.
 
 
-[Good resources on Toolchains: 
- [https://elinux.org/Toolchains](https://elinux.org/Toolchains)
-
- [https://toolchains.bootlin.com/](https://toolchains.bootlin.com/) ].
+[Good resources on Toolchains: <br>
+*  [https://elinux.org/Toolchains](https://elinux.org/Toolchains)
+*  [https://toolchains.bootlin.com/](https://toolchains.bootlin.com/) 
+].
 
 ***
 
