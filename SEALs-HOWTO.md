@@ -13,20 +13,41 @@ prerequisites (GNU toolchain), etc. (read through the links provided below).
 
 Please read the ['HOWTO Install required packages on the Host for SEALS'](https://github.com/kaiwan/seals/wiki/HOWTO-Install-required-packages-on-the-Host-for-SEALS) wiki page for details.
 
- - x86-to-ARM toolchain (pl see download links below)
-_   (remember to change the PATH env variable to point to the toolchain bin/ folder)_
- - busybox middleware component
- - QEMU (particularly, qemu-system-arm)
- - mkfs.ext4
- - libncurses5-dev package
- - make (binutils)  
+ - x86_64-to-ARM toolchain (pl see download links below)
 
-You can use your distro's package manager software to install all packages
-(typically apt-get / dpkg on Debian/Ubuntu/Mint or yum on Fedora).  
+**Practically**: 
+0. Prereqs: install the following packages:
+sudo apt install qemu-system-arm lzop libncurses5-dev libncursesw5 libncursesw5-dev mkfs.ext4 make
+
+1. Create a staging folder
+mkdir -p ~/seals_staging/seals_staging_vexpress
+STG=~/seals_staging/seals_staging_vexpress
+
+2. Toolchain
+wget https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf.tar.xz 
+Extract to /opt:
+sudo tar xf gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf.tar.xz --directory=/opt/
+install latest toolchain (as of Apr 2022):
+
+3. change the PATH env variable to point to the toolchain bin/ folder
+export PATH=${PATH}:/opt/gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf/bin/
+
+4. Install kernel source tree in the staging dir
+
+cd $STG
+wget https://mirrors.edge.kernel.org/pub/linux/kernel/v5.x/linux-5.10.109.tar.xz
+tar xf linux-5.10.109.tar.xz
+
+5. Install busybox source tree in the staging dir
+
+cd $STG
+wget https://busybox.net/downloads/busybox-1.33.2.tar.bz2
+unzip busybox-1.33.2.tar.bz2
 
 
-**3. The build configuration script**  
+**6. The build configuration script**  
 Name: build.config 
+Update it to reflect the Linux kernel, busybox versions and locations installed above.
 
 To help the developer configure the project environment, the build scripts
 parse in and use a configuration script. This lets you (the developer/user) easily
@@ -34,19 +55,14 @@ change things like the paths to the toolchain, busybox source, images folder, et
 Also, the ARM ISA to build against (choice currently is the ARMv7), the 
 Linux kernel source tree location, etc.  
 
-
-**4. The SEALs - "Simple Embedded Arm Linux system" - build script:**
+**7. The SEALs - "Simple Embedded Arm Linux system" - build script:**
+Run it!
 
 build_SEALS.sh  : the SEALS main build script.
  ARMv7 ARM Linux kernel, enhanced root filesystem: dynamic busybox, shared 
  libraries, init & etc files/scripts, device nodes, etc.
  We now use an ext4 filesystem, formatted upon a *non-volatile SDcard* as 
  the root filesystem!
-
-[UPDATE:
-Older scripts, 1_build* and 3_build* now retired from use. 
-Just use the above build_SEALS.sh script.
-]
 
 
 **Resources / Links**  
