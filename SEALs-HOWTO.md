@@ -1,21 +1,15 @@
 # SEALs - "Simple Embedded Arm Linux system" 
-Custom kernel + root filesystem for an "embedded" QEMU/ARM-32 Linux system.
+Custom kernel + DTB + root filesystem images for an "embedded" QEMU/ARM-32 Linux system.
 
 How to use this project:
----------------------------------------------------------------
-Steps:
----------------------------------------------------------------
-1. **Familiarize yourself** with the embedded Linux build environment, 
+**Familiarize yourself** with the embedded Linux build environment, 
 prerequisites (GNU toolchain), etc. (read through the links provided below).  
 (And do glance through the ['Home' wiki page](https://github.com/kaiwan/seals/wiki) first).
 
-2. **Install all required components** before starting to use these scripts:
+---------------------------------------------------------------
+Steps:
+---------------------------------------------------------------
 
-Please read the ['HOWTO Install required packages on the Host for SEALS'](https://github.com/kaiwan/seals/wiki/HOWTO-Install-required-packages-on-the-Host-for-SEALS) wiki page for details.
-
- - x86_64-to-ARM toolchain (pl see download links below)
-
-**Practically**: 
 0. Prereqs: install the following packages:
 `sudo apt install qemu-system-arm lzop libncurses5-dev libncursesw5 libncursesw5-dev mkfs.ext4 make`
 In case you face issues installing the libncursesw package, do refer this link: https://askubuntu.com/a/1254311/245524.
