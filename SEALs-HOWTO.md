@@ -17,32 +17,32 @@ Please read the ['HOWTO Install required packages on the Host for SEALS'](https:
 
 **Practically**: 
 0. Prereqs: install the following packages:
-sudo apt install qemu-system-arm lzop libncurses5-dev libncursesw5 libncursesw5-dev mkfs.ext4 make
-
+`sudo apt install qemu-system-arm lzop libncurses5-dev libncursesw5 libncursesw5-dev mkfs.ext4 make`
+In case you face issues installing the libncursesw package, do refer this link: https://askubuntu.com/a/1254311/245524.
+ 
 1. Create a staging folder
-mkdir -p ~/seals_staging/seals_staging_vexpress
-STG=~/seals_staging/seals_staging_vexpress
+`mkdir -p ~/seals_staging/seals_staging_vexpress`
+`STG=~/seals_staging/seals_staging_vexpress`
 
-2. Toolchain
-wget https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf.tar.xz 
+2. Install latest toolchain (as of Apr 2022):
+`wget https://developer.arm.com/-/media/Files/downloads/gnu-a/10.3-2021.07/binrel/gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf.tar.xz` 
 Extract to /opt:
-sudo tar xf gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf.tar.xz --directory=/opt/
-install latest toolchain (as of Apr 2022):
+`sudo tar xf gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf.tar.xz --directory=/opt/`
 
 3. change the PATH env variable to point to the toolchain bin/ folder
-export PATH=${PATH}:/opt/gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf/bin/
+`export PATH=${PATH}:/opt/gcc-arm-10.3-2021.07-x86_64-arm-none-linux-gnueabihf/bin/`
 
 4. Install kernel source tree in the staging dir
 
-cd $STG
-wget https://mirrors.edge.kernel.org/pub/linux/kernel/v5.x/linux-5.10.109.tar.xz
-tar xf linux-5.10.109.tar.xz
+`cd $STG`
+`wget https://mirrors.edge.kernel.org/pub/linux/kernel/v5.x/linux-5.10.109.tar.xz`
+`tar xf linux-5.10.109.tar.xz`
 
 5. Install busybox source tree in the staging dir
 
-cd $STG
-wget https://busybox.net/downloads/busybox-1.33.2.tar.bz2
-unzip busybox-1.33.2.tar.bz2
+`cd $STG`
+`wget https://busybox.net/downloads/busybox-1.33.2.tar.bz2`
+`unzip busybox-1.33.2.tar.bz2`
 
 
 **6. The build configuration script**  
