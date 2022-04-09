@@ -41,13 +41,20 @@ Extract to /opt:
 
 **6. The build configuration script**  
 Name: build.config 
-Update it to reflect the Linux kernel, busybox versions and locations installed above.
+Update it's content to reflect the staging dir, Linux kernel, busybox versions, locations on disk
+where you've installed them, etc.
+
+build.config is a soft (symbolic) link to the actual config file (by default it's set to
+point to the build.config.vexpress config file). Update it to point to your required config file,
+if different (f.e. if your new config file is named build.config.myboard, can use
+  `ln -sf build.config.myboard build.config`
+)
 
 To help the developer configure the project environment, the build scripts
 parse in and use a configuration script. This lets you (the developer/user) easily
 change things like the paths to the toolchain, busybox source, images folder, etc.
 Also, the ARM ISA to build against (choice currently is the ARMv7), the 
-Linux kernel source tree location, etc.  
+Linux kernel + busybox source tree location, etc.  
 
 **7. The SEALs - "Simple Embedded Arm Linux system" - build script:**
 Run it!
