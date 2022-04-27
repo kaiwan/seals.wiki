@@ -20,7 +20,7 @@ Have used it on Fedora 28 with the Linaro toolchain (see below) and all went wel
 
 ### x86-to-ARM GNU Toolchain
 
-_**[UPDATE: 23Mar2018: the download links provided earlier) for the Mentor Graphics toolchain do not work any longer.**_
+_**[UPDATE: Apr2022: the download links provided earlier) for the Mentor Graphics toolchain do not work any longer.**_
 _**Thus, we show how to install the toolchain ]**_.
 
 NOTE- often, folks install a toolchain using the distro's package management software
@@ -36,22 +36,22 @@ may change in future._
 
 _**Update: location for ARM Toolchain download**_
 
-[ARM Toolchain download, from the ARM Developer website for A-profile architecture](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-a/downloads)
+[ARM Toolchain download, from the ARM GNU Toolchain Downloads page](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/downloads)
 
-Navigate to the above URL, to the section labelled _x86_64 Linux hosted cross compilers_ and download the latest stable version of 
-`gcc-arm-x.y.z-x86_64-arm-none-linux-gnueabihf.tar.xz`
+Navigate to the above URL, scroll down to the section labelled _x86_64 Linux hosted cross toolchains_ and download the latest stable version of the _AArch32 GNU/Linux target with hard float (arm-none-linux-gnueabihf)_ toolchain: 
+`gcc-arm-w.x.y-x86_64-arm-none-linux-gnueabihf.tar.xz` (you can do so with `wget <url>`).
 
 
 _**Steps after downloading:**_
-1. Extract the above `gcc-arm-x.y.z-x86_64-arm-none-linux-gnueabihf.tar.xz` file (I extracted them into my ~/Downloads dir)
-2. Set, in the _build.config_ file:
+1. Extract the above `gcc-arm-w.x.y-x86_64-arm-none-linux-gnueabihf.tar.xz` file (I extracted them into my ~/Downloads dir)
+2. Then, in the SEAL's _build.config_ file:
 
-   2.1 the `CXX` variable to the toolchain prefix (usually `arm-none-linux-gnueabihf-` )
+   2.1 set the `CXX` variable to the toolchain prefix (usually `arm-none-linux-gnueabihf-` )
 
-   2.2 the `CXX_LOC` variable to the download location on your disk.
+   2.2 set the `CXX_LOC` variable to the download location on your disk.
 
 
-[Good resources on Toolchains: <br>
+[FYI, other good resources on Toolchains: <br>
 *  [https://elinux.org/Toolchains](https://elinux.org/Toolchains)
 *  [https://toolchains.bootlin.com/](https://toolchains.bootlin.com/) 
 ].
