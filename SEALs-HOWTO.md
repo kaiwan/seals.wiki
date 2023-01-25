@@ -71,11 +71,12 @@ Fetch it:
 `-rw-rw-r-- 1 osboxes osboxes 125M Dec 21 01:37  arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz`
 `$`
 
-Extract the above .tar.xz files (I extracted them into my ~/Downloads dir)
-`       $ tar xf arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz`
+Extract the above .tar.xz files (I extracted them into my ~/Downloads dir):
 
-       `...`
-       `$ ls`
+` $ tar xf arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz`
+
+   `...`
+ `$ ls`
 
 `**arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/**        wget-log`
 `arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz`
