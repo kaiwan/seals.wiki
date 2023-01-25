@@ -52,24 +52,24 @@ Remove the _?rev..._ and everything following it from the URL; thus, we get the 
 
 Fetch it:
 
-`wget https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz
+`wget https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz`
 
 `...`
 
-`HTTP request sent, awaiting response... 200 OK`
-`Length: 130708344 (125M) [application/octet-stream]`
-`Saving to: ‘arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz’`
+`HTTP request sent, awaiting response... 200 OK``
+``Length: 130708344 (125M) [application/octet-stream]``
+``Saving to: ‘arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz’``
 
-`arm-gnu-toolchain-12.2.rel1-x8 100%[=================================================>] 124.65M  4.24MB/s    in 30s     `
+``arm-gnu-toolchain-12.2.rel1-x8 100%[=================================================>] 124.65M  4.24MB/s    in 30s     ``
 
-`...`
+``...``
 
-`$ ls -lth`
+``$ ls -lth``
 
-`total 250M`
-`-rw-rw-r-- 1 osboxes osboxes  18K Jan 25 09:35  wget-log`
-`-rw-rw-r-- 1 osboxes osboxes 125M Dec 21 01:37  arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz`
-`$`
+``total 250M``
+``-rw-rw-r-- 1 osboxes osboxes  18K Jan 25 09:35  wget-log``
+``-rw-rw-r-- 1 osboxes osboxes 125M Dec 21 01:37  arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz``
+``$``
 
 Extract the above .tar.xz files (I extracted them into my ~/Downloads dir):
 
@@ -85,10 +85,10 @@ Look inside the extracted toolchain folder:
 
 `$ ls arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/`
 
-`12.2.rel1-x86_64-aarch64-none-linux-gnu-manifest.txt  **bin/**      lib/    libexec/`
+`12.2.rel1-x86_64-aarch64-none-linux-gnu-manifest.txt  bin/      lib/    libexec/`
 `aarch64-none-linux-gnu/                               include/  lib64/  share/`
 
-The actual toolchain binary executables are under the bin/ folder:
+The actual toolchain binary executables are under the **bin/** folder:
 
 `$ ls arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/bin/`
 
