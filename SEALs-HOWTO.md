@@ -52,14 +52,16 @@ Remove the _?rev..._ and everything following it from the URL; thus, we get the 
 
 Fetch it:
 
-`wget [https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz](https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz?rev=6750d007ffbf4134b30ea58ea5bf5223) `
+`wget https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz
 
 `...`
+
 `HTTP request sent, awaiting response... 200 OK`
 `Length: 130708344 (125M) [application/octet-stream]`
 `Saving to: ‘arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz’`
 
 `arm-gnu-toolchain-12.2.rel1-x8 100%[=================================================>] 124.65M  4.24MB/s    in 30s     `
+
 `...`
 
 `$ ls -lth`
@@ -70,28 +72,31 @@ Fetch it:
 `$`
 
 Extract the above .tar.xz files (I extracted them into my ~/Downloads dir)
-       $ tar xf arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz
+`       $ tar xf arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz`
 
-       ...
-       $ ls
+       `...`
+       `$ ls`
 
-**arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/**        wget-log
-arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz
+`**arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/**        wget-log`
+`arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz`
 
+Look inside the extracted toolchain folder:
 
-$ ls arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/
+`$ ls arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/`
 
-12.2.rel1-x86_64-aarch64-none-linux-gnu-manifest.txt  **bin/**      lib/    libexec/
-aarch64-none-linux-gnu/                               include/  lib64/  share/
+`12.2.rel1-x86_64-aarch64-none-linux-gnu-manifest.txt  **bin/**      lib/    libexec/`
+`aarch64-none-linux-gnu/                               include/  lib64/  share/`
 
-Actual toolchain binary executables are under the bin/ folder:
+The actual toolchain binary executables are under the bin/ folder:
 
 `$ ls arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/bin/`
 
 `aarch64-none-linux-gnu-addr2line*   aarch64-none-linux-gnu-gcc-ar*         aarch64-none-linux-gnu-ld.bfd*`
 `aarch64-none-linux-gnu-ar*          aarch64-none-linux-gnu-gcc-nm*         aarch64-none-linux-gnu-ld.gold*`
 `aarch64-none-linux-gnu-as*          aarch64-none-linux-gnu-gcc-ranlib*     aarch64-none-linux-gnu-lto-dump*`
+
 `[...]`
+
 `aarch64-none-linux-gnu-gcc-12.2.1*  aarch64-none-linux-gnu-ld*             aarch64-none-linux-gnu-strip*`
 
 Let’s run the cross-compiler gcc:
@@ -109,9 +114,9 @@ Let’s run the cross-compiler gcc:
 `gcc version 12.2.1 20221205 (Arm GNU Toolchain 12.2.Rel1 (Build arm-12.24)) `
 `$ `
 
-Works!
+It works!
 
-    2. Setup your PATH environment variable to point to the toolchain binaries:
+2. Setup your PATH environment variable to point to the toolchain binaries:
 
 Eg.
    `    $ export PATH=${PATH}:~/Downloads/arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu/bin`
@@ -123,7 +128,9 @@ Let's try:
 `aarch64-none-linux-gnu-addr2line      aarch64-none-linux-gnu-gcc-ar         aarch64-none-linux-gnu-ld.bfd`
 `aarch64-none-linux-gnu-ar             aarch64-none-linux-gnu-gcc-nm         aarch64-none-linux-gnu-ld.gold`
 `aarch64-none-linux-gnu-as             aarch64-none-linux-gnu-gcc-ranlib     aarch64-none-linux-gnu-lto-dump`
+
 [...]
+
 `aarch64-none-linux-gnu-gcc-12.2.1     aarch64-none-linux-gnu-ld             aarch64-none-linux-gnu-strip`
 
 `$ aarch64-none-linux-gnu-gcc`
@@ -134,7 +141,7 @@ Let's try:
 
 Okay.
 
-    3. Test the cross toolchain: ensure a ‘C’ program compiles and links correctly.
+3. Test the cross toolchain: ensure a ‘C’ program compiles and links correctly.
 
 
 **4. The build configuration script**  
@@ -145,7 +152,6 @@ build.config is a soft (symbolic) link to the actual config file (by default it'
 point to the build.config.arm64_qemuvirt config file). Update it to point to your required config file,
 if different (f.e. if your new config file is named build.config.myboard, can use
   `ln -sf build.config.myboard build.config`
-
 )
 
 To help the developer configure the project environment, the build scripts
