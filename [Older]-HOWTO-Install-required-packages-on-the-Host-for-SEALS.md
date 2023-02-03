@@ -1,3 +1,8 @@
+UPDATE-
+The info here's mostly superseded by the 'SEALS Howto' wiki page.
+
+
+
 Setting up your system to try out the SEALS project (in a nutshell, allowing one to build a “skeletal” ARM/Linux kernel and root filesystem emulated using Qemu):
 
 ## **Required Components:**
