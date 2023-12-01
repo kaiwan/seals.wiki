@@ -27,13 +27,21 @@ in the locations as specified by your build.config file.
 
 
 **2. Install latest toolchain (as of Jan 2023):**
-
+Best is to download the latest stable x86_64-to-AArch64 toolchain from the official ARM downloads page:
 [ARM Toolchain download, from the ARM GNU Toolchain Downloads page](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/downloads)
 
-• Aarch32 vGNU/Linux target with hard float (arm-none-linux-gnueabihf):
-        ◦ [arm-gnu-toolchain-12.2.rel1-x86_64-arm-none-linux-gnueabihf.tar.xz](https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-arm-none-linux-gnueabihf.tar.xz?rev=9929cb6c0e8948f0ba1a621167fcd56d&hash=1259035C716B41C675DCA7D76913684B5AD8C239)
-    • AArch64 GNU/Linux target (aarch64-none-linux-gnu)
-        ◦ [arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz](https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz?rev=6750d007ffbf4134b30ea58ea5bf5223&hash=6C7D2A7C9BD409C42077F203DF120385AEEBB3F5)
+Once there, scroll to (careful!) this section (for a given tc release):<br>
+`x86_64 Linux hosted cross toolchains `
+and then (assuming you want the 64-bit one) to this:<br>
+`AArch64 GNU/Linux target (aarch64-none-linux-gnu)`
+
+(Here we assume your build host is Linux x86_64 and the target is AArch64; change accordingly...).
+
+Examples:
+* Aarch32 vGNU/Linux target with hard float (arm-none-linux-gnueabihf):
+  * [arm-gnu-toolchain-12.2.rel1-x86_64-arm-none-linux-gnueabihf.tar.xz](https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-arm-none-linux-gnueabihf.tar.xz?rev=9929cb6c0e8948f0ba1a621167fcd56d&hash=1259035C716B41C675DCA7D76913684B5AD8C239)
+* AArch64 GNU/Linux target (aarch64-none-linux-gnu)
+  * [arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz](https://developer.arm.com/-/media/Files/downloads/gnu/12.2.rel1/binrel/arm-gnu-toolchain-12.2.rel1-x86_64-aarch64-none-linux-gnu.tar.xz?rev=6750d007ffbf4134b30ea58ea5bf5223&hash=6C7D2A7C9BD409C42077F203DF120385AEEBB3F5)
 
 Fetch the compressed x86_64-to-Arm[64] toolchain:
 
