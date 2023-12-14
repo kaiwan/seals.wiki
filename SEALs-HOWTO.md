@@ -13,7 +13,7 @@ Steps:
 **0. Prereqs: Debian/Ubuntu users: install the following packages:**
 
 
-`sudo apt install qemu-system-arm lzop libncurses5-dev libncursesw5 libncursesw5-dev mkfs.ext4 make`
+`sudo apt install qemu-system-arm lzop libncurses-dev libncursesw6 libncursesw6-dev mkfs.ext4 make`
 In case you face issues installing the libncursesw package, do refer this link: https://askubuntu.com/a/1254311/245524.
 
 **1. *UPDATE***
